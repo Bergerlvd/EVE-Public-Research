@@ -1,0 +1,22 @@
+name: Public intake receipt
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+  contents: read
+jobs:
+  receipt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Acknowledge and queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          set -eu
+          gh label create "awaiting-review" --color "D4C5A9" --description "Awaiting feasibility and authorization review" --force
+          gh issue edit "$ISSUE_NUMBER" --add-label "awaiting-review"
+          gh issue comment "$ISSUE_NUMBER" --body "Thank you for your submission. This is an automated receipt, not acceptance of the project. Your request awaits feasibility, safety and rights review. Please do not share confidential or personal information here. / Merci pour votre proposition. Votre demande est en attente d'examen; cet accusé automatique ne constitue pas un engagement."
