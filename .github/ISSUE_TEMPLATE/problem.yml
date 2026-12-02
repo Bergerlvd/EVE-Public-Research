@@ -1,0 +1,51 @@
+name: Propose a research or engineering problem
+description: Share a non-confidential challenge for potential collaborative investigation.
+title: "[Problem] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This submission is PUBLIC. Do not include personal data, credentials, unpublished proprietary work or confidential partner information. Submission does not guarantee acceptance, a solution or a delivery date. English and French are welcome.
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain / Domaine
+      options:
+        - AI and data
+        - Software and systems engineering
+        - Scientific research
+        - Education
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Problématique
+      description: Explain the difficulty and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: attempts
+    attributes:
+      label: Existing approaches / Travaux déjà réalisés
+      description: Describe attempted solutions and known constraints.
+  - type: textarea
+    id: success
+    attributes:
+      label: Success criteria / Critères de réussite
+      description: What measurable outcome would constitute progress?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Public reproducible evidence / Éléments publics reproductibles
+      description: Optional public links or synthetic examples only.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Publication acknowledgement
+      options:
+        - label: I understand this issue is public and I have permission to share its contents.
+          required: true
