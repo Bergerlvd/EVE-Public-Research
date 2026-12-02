@@ -22,3 +22,7 @@ Researchers and engineers are welcome to raise methodological questions and prop
 EVE est une initiative expérimentale de Diamond Project consacrée à l’orchestration de l’IA, à la qualification des systèmes et à la gouvernance humaine. Cet espace public présente les travaux autorisés à la diffusion, sans divulguer les architectures propriétaires.
 
 [Diamond Project](https://diamondproject.gold)
+
+## Open Problem Lab
+
+[Propose a research or engineering challenge](https://github.com/Bergerlvd/EVE-Public-Research/issues/new?template=problem.yml) · [Collaboration protocol](OPEN_PROBLEM_LAB.md). Public, non-confidential submissions only. Acceptance is subject to review.
