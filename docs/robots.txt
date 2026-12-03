@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bergerlvd.github.io/EVE-Public-Research/sitemap.xml
