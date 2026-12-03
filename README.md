@@ -1,8 +1,25 @@
 # EVE™ Public Research
 
-**Intelligence. Evidence. Authority.**
+**Check declared evidence origins and detect contradictory claims with two standalone Python experiments.**
 
 An independent experimental research initiative by Diamond Project, France.
+
+## Quick start
+
+Requires Git and Python 3. No packages, credentials or API calls.
+
+```sh
+git clone https://github.com/Bergerlvd/EVE-Public-Research.git
+cd EVE-Public-Research
+python demonstrators/source_origins.py
+python demonstrators/contradictions.py
+```
+
+The first script counts distinct declared origins rather than repeated reports. The second classifies synthetic Boolean claims as insufficient, contested, requiring review, or corroborated according to declared labels.
+
+Both use ASCII origin identifiers, ignoring surrounding spaces and tabs and normalizing case. Missing origins are not independent evidence. Distinct labels do not prove actual independence or factual truth.
+
+[Demonstrator documentation](demonstrators/README.md) · [Contradiction experiment](demonstrators/CONTRADICTIONS.md) · [Historical results](demonstrators/RESULTS.md)
 
 EVE investigates evidence-based AI orchestration, systems qualification, reproducibility and human-governed execution. This repository is a public research interface, not the implementation of the private EVE platform.
 
@@ -34,3 +51,5 @@ EVE est une initiative expérimentale de Diamond Project consacrée à l’orche
 ## Strategic partnerships
 
 [Independent mandate-based partnerships](PARTNERSHIPS.md) for organizations and institutions.
+
+If these experiments are useful to you, consider starring the repository.
