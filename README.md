@@ -26,3 +26,7 @@ EVE est une initiative expérimentale de Diamond Project consacrée à l’orche
 ## Open Problem Lab
 
 [Propose a research or engineering challenge](https://github.com/Bergerlvd/EVE-Public-Research/issues/new?template=problem.yml) · [Collaboration protocol](OPEN_PROBLEM_LAB.md). Public, non-confidential submissions only. Acceptance is subject to review.
+
+## Public launch and professional collaboration
+
+[Founding announcement](ANNOUNCEMENT.md) · [Free access and professional services](SERVICES.md)
