@@ -30,3 +30,7 @@ EVE est une initiative expérimentale de Diamond Project consacrée à l’orche
 ## Public launch and professional collaboration
 
 [Founding announcement](ANNOUNCEMENT.md) · [Free access and professional services](SERVICES.md)
+
+## Strategic partnerships
+
+[Independent mandate-based partnerships](PARTNERSHIPS.md) for organizations and institutions.
